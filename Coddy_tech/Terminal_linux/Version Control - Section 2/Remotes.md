@@ -9,6 +9,10 @@
 <img width="1050" height="1035" alt="image" src="https://github.com/user-attachments/assets/f532bf82-591e-4c1d-858f-4f44b8d1db5b" />
 
 
+## What Is A Remote
+
+<img width="907" height="487" alt="image" src="https://github.com/user-attachments/assets/182795c5-df02-4c3d-83e7-18ee7038e508" />
+<img width="2052" height="1147" alt="image" src="https://github.com/user-attachments/assets/0a20457b-e280-4437-98d0-0074d1af64a9" />
 
 
 
