@@ -15,5 +15,15 @@
 <img width="2052" height="1147" alt="image" src="https://github.com/user-attachments/assets/0a20457b-e280-4437-98d0-0074d1af64a9" />
 
 
+## Add A Remote
+
+<img width="732" height="732" alt="image" src="https://github.com/user-attachments/assets/94da6ca3-4147-4653-803c-334b146f3cb6" />
+<img width="1058" height="1045" alt="image" src="https://github.com/user-attachments/assets/16733fcd-364e-45db-8a26-784f5cd91090" />
+<img width="1035" height="1046" alt="image" src="https://github.com/user-attachments/assets/bc1ecbe0-6991-40fa-9713-ac5976e78f29" />
+<img width="1076" height="1078" alt="image" src="https://github.com/user-attachments/assets/d2339245-6dc7-4144-91ba-625fb9c846ad" />
+<img width="1023" height="1016" alt="image" src="https://github.com/user-attachments/assets/236e8669-59e9-4242-a8bf-9bff05fdb6df" />
+<img width="1041" height="1030" alt="image" src="https://github.com/user-attachments/assets/800ab926-6387-4a5d-b7a0-39fd229dee21" />
+<img width="1018" height="1008" alt="image" src="https://github.com/user-attachments/assets/7a560ac3-5d1b-4999-9b9d-40c7cbdb0249" />
+<img width="1067" height="1037" alt="image" src="https://github.com/user-attachments/assets/b4f4de79-c7c2-4d91-afff-0eb453a96e47" />
 
 
