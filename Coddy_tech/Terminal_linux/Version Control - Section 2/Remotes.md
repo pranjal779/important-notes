@@ -26,4 +26,8 @@
 <img width="1018" height="1008" alt="image" src="https://github.com/user-attachments/assets/7a560ac3-5d1b-4999-9b9d-40c7cbdb0249" />
 <img width="1067" height="1037" alt="image" src="https://github.com/user-attachments/assets/b4f4de79-c7c2-4d91-afff-0eb453a96e47" />
 
+## Add A Remote
+
+<img width="1175" height="777" alt="image" src="https://github.com/user-attachments/assets/765a9cdd-2e9a-4355-be68-6ce739711ee9" />
+<img width="1996" height="1117" alt="image" src="https://github.com/user-attachments/assets/1664a493-2ffe-443e-9455-e4aeae66a699" />
 
