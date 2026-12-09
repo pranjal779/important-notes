@@ -44,6 +44,12 @@
 <img width="1002" height="1046" alt="image" src="https://github.com/user-attachments/assets/e31c10e6-32ff-4d7d-934c-f3f441baf7a7" />
 
 
+## Recap - Remote Setup
+
+<img width="717" height="542" alt="image" src="https://github.com/user-attachments/assets/5e5b46b2-2dbc-4be4-b3c4-73dedfe4c3fa" />
+<img width="1752" height="825" alt="image" src="https://github.com/user-attachments/assets/6ce8e8fa-25b2-4b1e-aa52-6165c5c79cae" />
+<img width="1901" height="841" alt="image" src="https://github.com/user-attachments/assets/fee78eee-1b3e-4c69-9b09-3b98c6dfde58" />
+<img width="787" height="891" alt="image" src="https://github.com/user-attachments/assets/77066dce-01ad-41cf-8810-0da4154adbb4" />
 
 
 
