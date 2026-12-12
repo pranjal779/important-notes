@@ -10,8 +10,20 @@
 <img width="1015" height="1242" alt="image" src="https://github.com/user-attachments/assets/ff976b9c-79f1-491a-b77a-5192e9fe82b2" />
 
 
+## Project Overview
+
+<img width="737" height="822" alt="image" src="https://github.com/user-attachments/assets/06a25974-c123-4546-925b-acb5e5dc3394" />
+<img width="1902" height="813" alt="image" src="https://github.com/user-attachments/assets/01f4c502-2b57-4f88-8d58-c5a626d3e9bc" />
 
 
+## Initialize Main
+
+<img width="2146" height="715" alt="image" src="https://github.com/user-attachments/assets/fc24d064-fa8f-4152-919f-be8c0b9f68c9" />
+<img width="1066" height="1060" alt="image" src="https://github.com/user-attachments/assets/83178161-5796-4b6e-87ae-12ba97202a8b" />
+<img width="1052" height="1000" alt="image" src="https://github.com/user-attachments/assets/6766995b-7ed9-4ae2-a02b-38e776df3dc4" />
+<img width="1025" height="1022" alt="image" src="https://github.com/user-attachments/assets/4c3bb2e2-e4cd-41a5-82f2-653ec1efe09f" />
+<img width="1063" height="1022" alt="image" src="https://github.com/user-attachments/assets/f890ad1d-62eb-462a-8f98-7fdb2a87e5ba" />
+<img width="1086" height="1020" alt="image" src="https://github.com/user-attachments/assets/afd2aca0-975d-4b1a-84b6-7a288deeb7e5" />
 
 
 
