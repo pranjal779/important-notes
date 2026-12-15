@@ -21,6 +21,8 @@ https://psychedelic-cuticle-e74.notion.site/AWS-Solutions-Architect-Associate-SA
 
 https://www.reddit.com/r/AWSCertifications/s/gq1pYeZt96
 
+https://github.com/RonitSachdev/aws-saa-c03-guides
+
 ## People who passed AWS Certifications
 
 [<img width="1020" height="1107" alt="image" src="https://github.com/user-attachments/assets/ea73e420-bd05-4761-b811-0d3c477e6db9" />](https://www.reddit.com/r/AWSCertifications/s/AJXbpHMChS)
