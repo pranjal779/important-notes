@@ -66,3 +66,21 @@
 
 
 
+## Merge The Feature
+
+
+<img width="741" height="326" alt="image" src="https://github.com/user-attachments/assets/0591c9d1-fa41-48ed-8111-b5161b83c93d" />
+<img width="1110" height="1028" alt="image" src="https://github.com/user-attachments/assets/b645c0e3-fe93-402a-8de5-6d99d827c2cf" />
+<img width="1050" height="1052" alt="image" src="https://github.com/user-attachments/assets/bcbb23c2-2d60-4808-a78c-06c0db31493d" />
+<img width="1037" height="1037" alt="image" src="https://github.com/user-attachments/assets/8206fcd0-f829-485d-9319-6831a47ebd1b" />
+<img width="1067" height="1041" alt="image" src="https://github.com/user-attachments/assets/9f4cb45c-e81c-4bdf-9b33-e6b5dc1b49e0" />
+<img width="1140" height="1076" alt="image" src="https://github.com/user-attachments/assets/b15e5e04-3ce7-4321-89c4-0c966f00ff9d" />
+
+
+
+
+
+
+
+
+
