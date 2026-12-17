@@ -77,6 +77,29 @@
 <img width="1140" height="1076" alt="image" src="https://github.com/user-attachments/assets/b15e5e04-3ce7-4321-89c4-0c966f00ff9d" />
 
 
+## Merge The Feature
+
+
+<img width="2032" height="1205" alt="image" src="https://github.com/user-attachments/assets/afd3ed3b-ecea-4b58-a9dd-6eb599743ddf" />
+<img width="2022" height="1415" alt="image" src="https://github.com/user-attachments/assets/48ead4f0-2534-4ff9-81fe-f1082e7c980d" />
+<img width="2076" height="1437" alt="image" src="https://github.com/user-attachments/assets/cb4957f0-9bb7-4054-8157-5b04d103ecfc" />
+
+
+## Clean Up
+
+<img width="738" height="490" alt="image" src="https://github.com/user-attachments/assets/ac888e31-026c-4e50-82db-90da0381b44b" />
+<img width="1112" height="1278" alt="image" src="https://github.com/user-attachments/assets/e6e16e72-16f3-466f-ba33-bc193ed5b8d1" />
+<img width="1290" height="1246" alt="image" src="https://github.com/user-attachments/assets/6cb14c8b-7e92-4134-96e1-1b151dfe779a" />
+<img width="1200" height="1228" alt="image" src="https://github.com/user-attachments/assets/50c06c0a-a04f-45cf-a4f6-2f0a516a88e2" />
+<img width="1157" height="1228" alt="image" src="https://github.com/user-attachments/assets/2e9332f4-b03c-42be-8bfb-680fb68303e4" />
+<img width="1117" height="1250" alt="image" src="https://github.com/user-attachments/assets/84ef835a-6d28-456c-ba69-c2fc1e4c5fa1" />
+<img width="2147" height="1396" alt="image" src="https://github.com/user-attachments/assets/4d19f22b-90c5-4491-ab37-124ebe588109" />
+
+
+
+
+
+
 
 
 
