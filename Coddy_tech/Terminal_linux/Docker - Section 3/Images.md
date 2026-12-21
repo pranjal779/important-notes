@@ -40,5 +40,20 @@
 <img width="2350" height="1087" alt="image" src="https://github.com/user-attachments/assets/2615d8eb-9c16-4052-b07d-eed7d93506a9" />
 
 
+## Recap - Image Wrangler
+
+<img width="1055" height="625" alt="image" src="https://github.com/user-attachments/assets/edde5377-b5e1-4fe8-b36b-8db416e96ee6" />
+<img width="2406" height="1406" alt="image" src="https://github.com/user-attachments/assets/f0cbe369-cb44-4d59-bdde-d9d820643040" />
+
+
+<img width="936" height="1168" alt="image" src="https://github.com/user-attachments/assets/9c74d08f-55a6-4a0f-b108-ca5bffffa9b6" />
+
+
+
+
+
+
+
+
 
 
