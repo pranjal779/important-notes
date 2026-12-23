@@ -40,6 +40,36 @@
 <img width="2355" height="1127" alt="image" src="https://github.com/user-attachments/assets/d310637a-489f-4a7a-8326-71d353d53002" />
 
 
+## Auto-Remove Containers
+
+<img width="817" height="661" alt="image" src="https://github.com/user-attachments/assets/60ff196e-4bad-4c4f-a8f1-34e76ec4a306" />
+<img width="1106" height="1026" alt="image" src="https://github.com/user-attachments/assets/af1f516c-a95f-451e-859d-1529a357cbed" />
+<img width="1147" height="1021" alt="image" src="https://github.com/user-attachments/assets/b54deb0f-cb28-4c35-b5b6-43ee0b5a68a9" />
+<img width="1202" height="1037" alt="image" src="https://github.com/user-attachments/assets/5765e718-a6e4-48f1-a495-d847ace2a7c3" />
+<img width="1177" height="1036" alt="image" src="https://github.com/user-attachments/assets/aa3391fb-f349-412c-8b25-cff9d4818b47" />
+<img width="1112" height="1041" alt="image" src="https://github.com/user-attachments/assets/e2ea6b76-9d30-4c22-b858-d8e5c6429477" />
+<img width="812" height="576" alt="image" src="https://github.com/user-attachments/assets/54b02ce9-2fd8-44bb-a5df-302beb0afc19" />
+<img width="2237" height="1057" alt="image" src="https://github.com/user-attachments/assets/d377d90a-a42b-4f0a-9e1b-e54d41f7338a" />
+
+## Recap - Container Runner
+
+<img width="1120" height="1437" alt="image" src="https://github.com/user-attachments/assets/eab25328-9fcc-42af-a590-397aae4e831d" />
+<img width="812" height="965" alt="image" src="https://github.com/user-attachments/assets/f52837a4-689c-431b-9a3a-3f18d97b64bf" />
+<img width="2342" height="1420" alt="image" src="https://github.com/user-attachments/assets/324f1520-da59-4af5-9552-ed14142f8e58" />
+<img width="960" height="1267" alt="image" src="https://github.com/user-attachments/assets/efc041ca-eb33-46c2-9f0e-c678abea63c0" />
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
