@@ -52,9 +52,27 @@
 <img width="2526" height="1377" alt="image" src="https://github.com/user-attachments/assets/56462033-70b8-4a04-9526-10873ae6532b" />
 
 
+## Stopping And Removing
+
+<img width="813" height="781" alt="image" src="https://github.com/user-attachments/assets/3bcf720a-b913-4a8e-9c67-a42318b62218" />
+<img width="1162" height="1025" alt="image" src="https://github.com/user-attachments/assets/1d169153-d23a-45e1-b7bd-c809109afdd7" />
+<img width="1136" height="1027" alt="image" src="https://github.com/user-attachments/assets/0710d2a9-7793-4d3c-9099-0540e410d49e" />
+<img width="1143" height="1018" alt="image" src="https://github.com/user-attachments/assets/99f161b3-ba87-41b1-aea2-43f6dfd5be32" />
+<img width="1122" height="1022" alt="image" src="https://github.com/user-attachments/assets/961d7037-4ab7-43dc-98f1-27b632ce87e0" />
+<img width="1101" height="1050" alt="image" src="https://github.com/user-attachments/assets/6050e7e3-8781-4703-801b-f274ac075153" />
+<img width="1202" height="1042" alt="image" src="https://github.com/user-attachments/assets/476afa85-8eb4-4aa7-9bc1-091b2237835c" />
 
 
+## Stopping And Removing lab
 
+<img width="1150" height="547" alt="image" src="https://github.com/user-attachments/assets/168a83d8-28a3-4efa-a0fd-954ea2d8866d" />
+<img width="2505" height="1096" alt="image" src="https://github.com/user-attachments/assets/ecb49c13-f983-47c7-8072-a2fa6eb2237c" />
+
+
+## Recap - Container Lifecycle
+
+<img width="1107" height="626" alt="image" src="https://github.com/user-attachments/assets/deda77d4-1ea2-41c3-b0e3-85ef91b36aa4" />
+<img width="2492" height="1060" alt="image" src="https://github.com/user-attachments/assets/7dec0367-e88e-4b61-82f0-ad707d9ca3b5" />
 
 
 
