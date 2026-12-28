@@ -19,4 +19,28 @@
 # Networks
 
 <img width="967" height="882" alt="image" src="https://github.com/user-attachments/assets/90776b94-1459-4f1e-b5c8-39b3daba745e" />
+<img width="820" height="720" alt="image" src="https://github.com/user-attachments/assets/85e893d4-59f5-4fcc-ac16-45aae96e610f" />
+<img width="2285" height="1296" alt="image" src="https://github.com/user-attachments/assets/c7437f9f-6763-4a60-be4d-52ca7446c3e2" />
+<img width="1173" height="1258" alt="image" src="https://github.com/user-attachments/assets/60c28d22-41cd-499d-b418-5e9fafa3eabf" />
+<img width="1237" height="1240" alt="image" src="https://github.com/user-attachments/assets/7e0eb4c6-dac4-400b-b658-fe1c2bc3a9bb" />
+<img width="1157" height="1207" alt="image" src="https://github.com/user-attachments/assets/99d758c3-46ce-420d-b052-66043eef162d" />
+<img width="2275" height="1270" alt="image" src="https://github.com/user-attachments/assets/0ca6561a-9afc-4408-87db-871bfa9522f1" />
+
+## Networks - Challenge - Beginner
+
+<img width="1032" height="508" alt="image" src="https://github.com/user-attachments/assets/2bbd9e2b-3c48-4b13-918f-2e0fefc7e678" />
+<img width="2442" height="1207" alt="image" src="https://github.com/user-attachments/assets/6d68f469-b365-41c5-8a74-e23838ba0c87" />
+
+
+## Recap - Managing Resources - Challenge - Easy
+
+<img width="955" height="1396" alt="image" src="https://github.com/user-attachments/assets/2ca93cd0-7584-4c6e-80bc-7d58a7700dee" />
+<img width="820" height="642" alt="image" src="https://github.com/user-attachments/assets/9a502fc0-61b7-46dd-a5a1-5c992d3cb7b8" />
+<img width="2266" height="1366" alt="image" src="https://github.com/user-attachments/assets/2807a26f-183e-4290-8183-33988b2048ca" />
+
+
+
+
+
+
 
