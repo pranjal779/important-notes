@@ -21,6 +21,39 @@
 <img width="1268" height="557" alt="image" src="https://github.com/user-attachments/assets/f681ff20-efa8-4aaf-af89-1e354f890db0" />
 <img width="2362" height="1083" alt="image" src="https://github.com/user-attachments/assets/0f18b7dd-04c8-4f63-99a3-11cdd6678b00" />
 
+## Build And Run
+
+<img width="1325" height="657" alt="image" src="https://github.com/user-attachments/assets/50265bc8-5ede-47b8-8f9a-85a4f10d9864" />
+<img width="1635" height="578" alt="image" src="https://github.com/user-attachments/assets/c609055d-7094-40f0-a38f-53989600f55d" />
+<img width="2335" height="1050" alt="image" src="https://github.com/user-attachments/assets/c452cd91-2c35-454d-a314-d057cb417a8d" />
+
+
+## Personalize The Greeting
+
+<img width="922" height="1102" alt="image" src="https://github.com/user-attachments/assets/b4fbb159-3054-4811-8082-1011ce0de872" />
+<img width="1311" height="725" alt="image" src="https://github.com/user-attachments/assets/bae2be2e-b6b9-4ee0-825b-09467280c88d" />
+<img width="1691" height="672" alt="image" src="https://github.com/user-attachments/assets/3fcb53c6-c4ff-4d62-9af6-ccf4c4d12598" />
+<img width="1462" height="707" alt="image" src="https://github.com/user-attachments/assets/9747efb5-0831-4600-b7a7-d2254f7b73f0" />
+<img width="2132" height="1437" alt="image" src="https://github.com/user-attachments/assets/12e68d88-a12d-4ea1-967c-c5e4bc08b398" />
+
+
+## Ship A Tagged Version
+
+<img width="901" height="1332" alt="image" src="https://github.com/user-attachments/assets/732bfd1e-8471-4d1c-9bec-cddcc6f39649" />
+
+## Ship A Tagged Version - Challenge - Medium
+
+<img width="1298" height="618" alt="image" src="https://github.com/user-attachments/assets/222333d8-eb51-4989-91f7-a7308061a951" />
+<img width="2152" height="1427" alt="image" src="https://github.com/user-attachments/assets/ec429f2c-76a9-4659-b975-9ccc38a31a77" />
+
+
+
+
+
+
+
+
+
 
 
 
