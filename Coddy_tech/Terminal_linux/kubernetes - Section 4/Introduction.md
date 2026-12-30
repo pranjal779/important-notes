@@ -24,6 +24,19 @@
 <img width="1147" height="1037" alt="image" src="https://github.com/user-attachments/assets/5cc67dad-7565-4ecf-a5a0-de1510fed1ad" />
 
 
+## The Cluster - Challenge - Beginner
+
+<img width="2061" height="902" alt="image" src="https://github.com/user-attachments/assets/3a54f9c8-7b41-4045-b6c3-c59d822ea687" />
+
+
+
+
+
+
+
+
+
+
 
 
 
