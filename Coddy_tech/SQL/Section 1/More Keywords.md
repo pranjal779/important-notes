@@ -15,6 +15,15 @@
 <img width="1991" height="1152" alt="image" src="https://github.com/user-attachments/assets/0c9ac87b-539b-48f4-83c7-2e5823758dcf" />
 
 
+## The LIKE keyword
+
+<img width="896" height="1198" alt="image" src="https://github.com/user-attachments/assets/d8907368-6649-45eb-8d7d-595a6f50ecb0" />
+<img width="970" height="1437" alt="image" src="https://github.com/user-attachments/assets/a18059cd-e779-4bcd-b437-d8ffa6c8e468" />
+<img width="2335" height="1417" alt="image" src="https://github.com/user-attachments/assets/99891c43-12fd-4680-b1f7-28b270d470fa" />
+<img width="1250" height="1257" alt="image" src="https://github.com/user-attachments/assets/8f7fe420-8c8b-4e23-8b06-e2f8040551e8" />
+<img width="1132" height="1241" alt="image" src="https://github.com/user-attachments/assets/f02eaf10-ff8a-4aee-8b72-7afdc772ae3a" />
+<img width="1110" height="1246" alt="image" src="https://github.com/user-attachments/assets/f7ab517b-2d7c-4a56-9841-6e3cade584e7" />
+<img width="1215" height="1260" alt="image" src="https://github.com/user-attachments/assets/b521ace6-495b-43b4-9218-8e803a9b31de" />
 
 
 
