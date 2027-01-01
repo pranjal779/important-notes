@@ -26,6 +26,9 @@
 <img width="1215" height="1260" alt="image" src="https://github.com/user-attachments/assets/b521ace6-495b-43b4-9218-8e803a9b31de" />
 
 
+### The LIKE keyword - Challenge - Easy
+
+<img width="2352" height="1163" alt="image" src="https://github.com/user-attachments/assets/1d2aaa05-cd88-4fd0-952c-06fce959e121" />
 
 
 
